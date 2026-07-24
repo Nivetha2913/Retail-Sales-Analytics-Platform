@@ -1,0 +1,52 @@
+product_id,product_name,category,base_price,supplier_id,tax_rate
+P001,Laptop,Electronics,1200.00,SUP_A,0.10
+P002,Smartphone,Electronics,800.00,SUP_A,0.10
+P003,T-Shirt,Apparel,25.00,SUP_B,0.05
+P004,Headphones,Electronics,150.00,SUP_C,0.08
+P005,Backpack,Apparel,300.00,SUP_B,0.05
+P006,Coffee Maker,Home & Kitchen,45.00,SUP_D,0.07
+P007,Blender,Home & Kitchen,120.00,SUP_D,0.07
+P008,Desk Lamp,Furniture,95.00,SUP_E,0.06
+P009,Electric Kettle,Home & Kitchen,60.00,SUP_D,0.07
+P010,Gaming Monitor,Electronics,220.00,SUP_A,0.10
+P011,Office Chair,Furniture,180.00,SUP_E,0.06
+P012,Smartwatch,Electronics,350.00,SUP_A,0.10
+P013,Water Bottle,Sports,40.00,SUP_F,0.05
+P014,Microwave Oven,Home & Kitchen,500.00,SUP_D,0.07
+P015,Running Shoes,Footwear,75.00,SUP_F,0.05
+P016,Keyboard,Electronics,110.00,SUP_C,0.08
+P017,Mouse Pad,Electronics,30.00,SUP_C,0.08
+P018,Digital Camera,Electronics,850.00,SUP_A,0.10
+P019,Yoga Mat,Sports,65.00,SUP_F,0.05
+P018,Digital Camera,Electronics,850.00,SUP_A,0.10
+P020,Air Fryer,Home & Kitchen,140.00,SUP_D,0.07
+P021,Bluetooth Speaker,Electronics,210.00,SUP_C,0.08
+P022,Sunglasses,Accessories,90.00,SUP_B,0.05
+P023,Leather Belt,Accessories,55.00,SUP_B,0.05
+P024,Vacuum Cleaner,Home & Kitchen,400.00,SUP_D,0.07
+P025,Standing Desk,Furniture,130.00,SUP_E,0.06
+P026,Wireless Earbuds,Electronics,280.00,SUP_C,0.08
+P027,Dumbbell Set,Sports,35.00,SUP_F,0.05
+P028,Tablet,Electronics,650.00,SUP_A,0.10
+P029,Toaster,Home & Kitchen,85.00,SUP_D,0.07
+P030,Winter Jacket,Apparel,175.00,SUP_B,0.05
+P031,Gaming Headset,Electronics,240.00,SUP_C,0.08
+P032,Bedside Table,Furniture,95.00,SUP_E,0.06
+P033,Casual Shorts,Apparel,50.00,SUP_B,0.05
+P034,Espresso Machine,Home & Kitchen,310.00,SUP_D,0.07
+P035,Tennis Racket,Sports,70.00,SUP_F,0.05
+P036,External Hard Drive,Electronics,160.00,SUP_A,0.10
+P037,Desk Fan,Home & Kitchen,40.00,SUP_D,0.07
+P038,Smart TV,Electronics,520.00,SUP_A,0.10
+P039,Hiking Boots,Footwear,115.00,SUP_F,0.05
+P040,Ergonomic Mouse,Electronics,230.00,SUP_C,0.08
+P041,Hoodie,Apparel,80.00,SUP_B,0.05
+P042,Soundbar,Electronics,190.00,SUP_C,0.08
+P043,Beanie,Accessories,45.00,SUP_B,0.05
+P044,Desk Organizer,Furniture,340.00,SUP_E,0.06
+P045,Fitness Tracker,Electronics,100.00,SUP_A,0.10
+P046,Electric Toothbrush,Health,70.00,SUP_D,0.07
+P047,Hair Dryer,Beauty,60.00,SUP_D,0.07
+P048,Travel Luggage,Accessories,210.00,SUP_B,0.05
+P049,Gaming Chair,Furniture,290.00,SUP_E,0.06
+P050,Action Camera,Electronics,380.00,SUP_A,0.10
